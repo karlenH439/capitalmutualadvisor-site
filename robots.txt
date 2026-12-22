@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /reviews/manage
+
+Sitemap: https://capitalmutualadvisor.com/sitemap.xml

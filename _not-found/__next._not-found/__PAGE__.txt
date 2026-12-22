@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/03nh24a2rbucg.js"
+4:"/_next/static/chunks/1xxz_sb-v_5nr.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[22016,["$3","$4"],""]
+c:I[97367,["$3","$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3","$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"wrap flex min-h-[85svh] flex-col items-start justify-center pt-32 pb-20","children":[["$","h1",null,{"className":"h-page max-w-[14ch]","children":"We could not find that page."}],["$","p",null,{"className":"lede mt-6 max-w-[32rem]","children":"It may have moved, or the address may have a typing error."}],["$","div",null,{"className":"mt-10 flex flex-col gap-4 sm:flex-row","children":[["$","$Lb",null,{"href":"/","className":"btn-gold","children":"Return Home"}],["$","$Lb",null,{"href":"/contact","className":"btn-line","children":"Contact Us"}]]}]]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#080808"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page not found | Capital Mutual Advisors LLC"}],["$","meta","1",{"name":"application-name","content":"Capital Mutual Advisors LLC"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","meta","4",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","link","5",{"rel":"icon","href":"/favicon.ico?favicon.3zg20bxytwxya.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","6",{"rel":"icon","href":"/icon.png?icon.1sl07r7li_bvd.png","sizes":"96x96","type":"image/png"}],["$","link","7",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3ij-yxo9w0n9e.png","sizes":"180x180","type":"image/png"}],["$","$L14","8",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$9"}},"a":"$@16","u":"$@17","b":"i1SYl2VPqHuC5idjwPCtL"}
+e:null
+17:true
+9:300
+9:C
+16:0
+7:"$undefined"
+15:"$undefined"
+f:"$undefined"

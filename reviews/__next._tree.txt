@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/0yq30e1vovxl-.css","style"]
+:HL["/_next/static/media/hanken_grotesk-s.p.3241148m1u9do.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/marcellus-s.p.3bt6-98rl8drt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"reviews","h":64,"c":"$Q2"}]]
+0:{"b":"i1SYl2VPqHuC5idjwPCtL","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
